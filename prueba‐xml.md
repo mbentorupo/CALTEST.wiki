@@ -1,1 +1,1 @@
-[guia.xml](https://github.com/mbentorupo/CALTEST/blob/main/guiaEclipse.xml)
+[guiaCodificación.xml](https://github.com/mbentorupo/CALTEST/blob/main/guiaEclipse.xml)

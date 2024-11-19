@@ -23,4 +23,5 @@ Con base en los datos:
 * El soporte de protocolos y cifrados modernos garantiza la seguridad de la conexión.
 * No se detectaron vulnerabilidades críticas conocidas.
 * La única posible mejora sería revisar los errores en la obtención de las listas de revocación (CRL).
+
 Esto indica que la web tiene un nivel de seguridad alto, adecuado para proteger las comunicaciones y datos de los usuarios.

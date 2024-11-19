@@ -25,3 +25,5 @@ Con base en los datos:
 * La única posible mejora sería revisar los errores en la obtención de las listas de revocación (CRL).
 
 Esto indica que la web tiene un nivel de seguridad alto, adecuado para proteger las comunicaciones y datos de los usuarios.
+
+![Captura de pantalla 2024-11-19 175440](https://github.com/user-attachments/assets/e0a5df58-949e-478b-8c55-0c8e20310c59)

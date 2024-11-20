@@ -7,6 +7,7 @@ La prueba de seguridad SSL/TLS de la web “www.upo.es” se realizó utilizando
 
 * 1.2)El servidor soporta protocolos modernos y seguros:
 > 1.2.1)TLS 1.3 y TLS 1.2: TLS 1.3 es la versión más segura del protocolo, eliminando vulnerabilidades presentes en versiones más antiguas.
+
 > 1.2.2)Protocolos inseguros como TLS 1.0, SSL 3 y SSL 2 no están habilitados, lo cual es positivo.
 
 * 1.3)Los cifrados soportados incluyen:
@@ -14,6 +15,7 @@ La prueba de seguridad SSL/TLS de la web “www.upo.es” se realizó utilizando
 
 * 1.4)El servidor no está afectado por las principales vulnerabilidades históricas:
 > 1.4.1)Heartbleed, POODLE, ROBOT, y BEAST están mitigados o no aplican.
+
 > 1.4.2)Soporte para Downgrade attack prevention (TLS_FALLBACK_SCSV) está habilitado, evitando ataques de tipo "downgrade".
 
 2)Conclusión

@@ -1,5 +1,4 @@
-# Prueba de Seguridad SSL/TLS
-## Web utilizada para la prueba
+**Prueba de Seguridad Qualys SSL Labs**
 La prueba de seguridad SSL/TLS de la web “www.upo.es” se realizó utilizando la herramienta Qualys SSL Labs. Esta plataforma permite evaluar la configuración del protocolo SSL/TLS, identificar posibles vulnerabilidades y verificar la compatibilidad con diferentes clientes y dispositivos.
 
 ## Resultados de la prueba

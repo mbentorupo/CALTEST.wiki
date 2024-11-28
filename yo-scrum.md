@@ -4,3 +4,15 @@ Las pruebas funcionales de una página web son esenciales para garantizar que lo
 Selenium es una herramienta ampliamente utilizada para automatizar pruebas funcionales en aplicaciones web. Su capacidad para interactuar con distintos navegadores y simular acciones de usuario, como clics, desplazamientos y entrada de datos, lo convierte en una elección ideal para evaluar el comportamiento de una página web.
 
 ![image](https://github.com/user-attachments/assets/400d37eb-65a8-4a82-8f5b-c3c12c30d7a1)
+
+#### * Prueba Redes Sociales
+Verifica que los enlaces a las redes sociales (como Facebook, Twitter, LinkedIn, etc.) en la página principal de la UPO redirigen correctamente a los perfiles oficiales de dichas redes.
+
+#### * Prueba Buscador
+Comprueba que el buscador en la página principal de la UPO muestra resultados relevantes y relacionados con los términos de búsqueda introducidos.
+
+#### * Prueba Acceso Personalizado
+Valida que los usuarios puedan iniciar sesión correctamente con credenciales válidas y que el sistema gestione adecuadamente los intentos fallidos con credenciales incorrectas.
+
+#### * Prueba Portal del Profesor
+Evalúa que el portal del profesorado permita realizar búsquedas por nombre y presente resultados relevantes y precisos.

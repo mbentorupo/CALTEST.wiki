@@ -12,7 +12,10 @@ Verifica que los enlaces a las redes sociales (como Facebook, Twitter, LinkedIn,
 Comprueba que el buscador en la página principal de la UPO muestra resultados relevantes y relacionados con los términos de búsqueda introducidos.
 
 #### * Prueba Acceso Personalizado
-Valida que los usuarios puedan iniciar sesión correctamente con credenciales válidas y que el sistema gestione adecuadamente los intentos fallidos con credenciales incorrectas.
+Comprueba el correcto funcionamiento del sistema de autenticación de la página de la Universidad Pablo de Olavide (UPO). Evaluaremos si los usuarios pueden acceder exitosamente con credenciales válidas y si el sistema responde de manera adecuada ante intentos con credenciales incorrectas, redirigiéndolos a la página principal.
 
 #### * Prueba Portal del Profesor
 Evalúa que el portal del profesorado permita realizar búsquedas por nombre y presente resultados relevantes y precisos.
+
+#### * Prueba Chatbot Pablo
+Evalúa la funcionalidad del chatbot Pablo, diseñado para proporcionar información sobre diversos aspectos de la Universidad Pablo de Olavide (UPO). La prueba consiste en interactuar con el chatbot para comprobar su capacidad de respuesta y precisión en la entrega de información sobre los grados ofertados por la UPO.

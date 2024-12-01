@@ -24,3 +24,4 @@ Evalúa la funcionalidad del chatbot Pablo, diseñado para proporcionar informac
 Comprueba la funcionalidad del Portal de Reclamaciones y Sugerencias de la página web de la Universidad Pablo de Olavide. Se evalúa si el portal se abre correctamente, permite seleccionar un buzón y si los resultados mostrados son relevantes al buzón elegido.
 
 ### Iteracción 2:
+En esta segunda iteración, el equipo se ha enfocado en el diseño y desarrollo de pruebas funcionales, de rendimiento, disponibilidad, seguridad y accesibilidad. Paralelamente, se prepararon los entornos técnicos necesarios para asegurar la ejecución automatizada e integrada de los tests en el flujo de desarrollo. También se avanzó en la documentación de resultados en la wiki y en la automatización de pruebas utilizando herramientas como Selenium, JMeter, Nmap, Qualys SSL Labs y WAVE.

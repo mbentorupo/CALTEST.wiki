@@ -25,3 +25,5 @@ Comprueba la funcionalidad del Portal de Reclamaciones y Sugerencias de la pági
 
 ### Iteracción 2:
 En esta segunda iteración, el equipo se ha enfocado en el diseño y desarrollo de pruebas funcionales, de rendimiento, disponibilidad, seguridad y accesibilidad. Paralelamente, se prepararon los entornos técnicos necesarios para asegurar la ejecución automatizada e integrada de los tests en el flujo de desarrollo. También se avanzó en la documentación de resultados en la wiki y en la automatización de pruebas utilizando herramientas como Selenium, JMeter, Nmap, Qualys SSL Labs y WAVE.
+
+Además, en esta iteración hemos mejorado la gestión de las funciones de los roles dentro del equipo, lo que ha permitido una mejor coordinación y eficiencia en la ejecución de las tareas. Sin embargo, durante la implementación de las pruebas funcionales implementadas hasta el momento (redes sociales, acceso personalizado y el buscador), se detectaron algunos fallos al probarlas en distintos portátiles. Sin embargo, el equipo consiguió identificar y corregir este problema.

@@ -20,5 +20,7 @@ Evalúa que el portal del profesorado permita realizar búsquedas por nombre y p
 #### * Prueba Chatbot Pablo
 Evalúa la funcionalidad del chatbot Pablo, diseñado para proporcionar información sobre diversos aspectos de la Universidad Pablo de Olavide (UPO). La prueba consiste en interactuar con el chatbot para comprobar su capacidad de respuesta y precisión en la entrega de información sobre los grados ofertados por la UPO.
 
+#### * Prueba Portal de Reclamaciones y Sugerencias
+Comprueba la funcionalidad del Portal de Reclamaciones y Sugerencias de la página web de la Universidad Pablo de Olavide. Se evalúa si el portal se abre correctamente, permite seleccionar un buzón y si los resultados mostrados son relevantes al buzón elegido.
 
 ### Iteracción 2:
